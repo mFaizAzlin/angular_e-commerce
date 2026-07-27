@@ -22,7 +22,6 @@ body {
 
 img {
     display: flex;
-    width: 100%;
 }
 
 a {
@@ -37,4 +36,14 @@ ul {
 html,
 body {
     scroll-behavior: smooth;
+}
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
 }
