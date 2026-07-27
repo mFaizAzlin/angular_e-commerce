@@ -22,6 +22,21 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "**/*",
+                "input": "src/assets",
+                "output": "assets"
+              },
+              {
+                "glob": "**/*",
+                "input": "src/assets/icons",
+                "output": "icons"
+              },
+              {
+                "glob": "**/*",
+                "input": "src/assets/images",
+                "output": "images"
               }
             ],
             "styles": [
