@@ -1,0 +1,23 @@
+<div class="search__container">
+    <div class="search__form-wrapper" [class.search__has-value]="searchTerm.length > 0">
+        <img src="icons/search_ic.png" [alt]="'search.ariaLabel' | translate" class="search__icon">
+        <input
+            type="text"
+            [placeholder]="'search.placeholder' | translate"
+            [(ngModel)]="searchTerm"
+            (keydown.enter)="onSearch($event)"
+            (focus)="onInputFocus()"
+            (blur)="onInputBlur()"
+            class="search__input"
+            [attr.aria-label]="'search.ariaLabel' | translate">
+        @if (searchTerm.length > 0) {
+            <button
+                (click)="searchTerm = ''; search.emit('')"
+                class="search__clear"
+                type="button"
+                [attr.aria-label]="'search.clear' | translate">
+                ✕
+            </button>
+        }
+    </div>
+</div>

@@ -1,0 +1,10 @@
+<div class="language-switcher">
+  @for (lang of languages; track lang.code) {
+    <button
+      (click)="switchLanguage(lang.code)"
+      [class.active]="currentLang === lang.code"
+      class="lang-btn">
+      {{ lang.name }}
+    </button>
+  }
+</div>

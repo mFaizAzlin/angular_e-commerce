@@ -1,0 +1,27 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "contact": "Contact",
+    "blog": "Blog",
+    "favorites": "Favoris",
+    "cart": "Panier",
+    "user": "Utilisateur"
+  },
+  "alt": {
+    "logo": "cyber",
+    "menu": "menu",
+    "favorites": "Favoris",
+    "cart": "Panier",
+    "user": "Utilisateur"
+  },
+  "search": {
+    "placeholder": "Rechercher...",
+    "ariaLabel": "Rechercher",
+    "clear": "Effacer la recherche"
+  },
+  "footer": {
+    "copyright": "© 2024 Votre entreprise. Tous droits réservés.",
+    "description": "Votre destination de commerce électronique de confiance"
+  }
+}
