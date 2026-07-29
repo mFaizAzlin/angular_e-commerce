@@ -1,29 +1,35 @@
 <nav>
     <div class="nav__header">
         <div class="nav__logo">
-            <img src="icons/logo_ic.png" alt="cyber">
+            <img src="icons/logo_ic.png" [attr.alt]="'alt.logo' | translate">
         </div>
         <div class="nav__menu__btn" id="menu-btn">
-            <a href="#"><img src="icons/menu_ic.png" alt="menu"></a>
+            <a href="#"><img src="icons/menu_ic.png" [attr.alt]="'alt.menu' | translate"></a>
         </div>
     </div>
-    <div class="nav__search">
-        <form action="/">
-            <img src="icons/search_ic.png" alt="search">
-            <input type="text" placeholder="Search">
-        </form>
-    </div>
+    <app-search
+        class="nav__search"
+        (search)="onSearch($event)"
+        (searchFocus)="onSearchFocus($event)">
+    </app-search>
     <ul class="nav__links" id="nav-links">
-        <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
-        <li><a routerLink="/about" routerLinkActive="active">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a routerLink="/blog" routerLinkActive="active">Blog</a></li>
+        @for (link of navLinks; track link.path) {
+            <li>
+                @if (link.isAnchor) {
+                    <a href="{{link.path}}">{{link.label | translate}}</a>
+                } @else {
+                    <a routerLink="{{link.path}}" routerLinkActive="active">{{link.label | translate}}</a>
+                }
+            </li>
+        }
     </ul>
     <ul class="nav__actions" id="nav-actions">
-        <li>
-            <a href="#"><img src="icons/favorites_ic.png" alt="favorites"></a>
-            <a href="#"><img src="icons/cart_ic.png" alt="cart"></a>
-            <a href="#"><img src="icons/user_ic.png" alt="user"></a>
-        </li>
+        @for (link of actionLinks; track link.path) {
+            <li>
+                <a routerLink="{{link.path}}" routerLinkActive="active">
+                    <img src="{{link.icon}}" [attr.alt]="link.label | translate">
+                </a>
+            </li>
+        }
     </ul>
 </nav>

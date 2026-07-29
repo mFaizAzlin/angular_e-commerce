@@ -1,0 +1,27 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "blog": "Blog",
+    "favorites": "Favorites",
+    "cart": "Cart",
+    "user": "User"
+  },
+  "alt": {
+    "logo": "cyber",
+    "menu": "menu",
+    "favorites": "Favorites",
+    "cart": "Cart",
+    "user": "User"
+  },
+  "search": {
+    "placeholder": "Search...",
+    "ariaLabel": "Search",
+    "clear": "Clear search"
+  },
+  "footer": {
+    "copyright": "© 2024 Your Company. All rights reserved.",
+    "description": "Your trusted e-commerce destination"
+  }
+}
