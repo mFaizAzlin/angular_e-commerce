@@ -1,7 +1,7 @@
 import { NavLink } from '../models/nav-link.model';
 
 export const Nav_links: NavLink[] = [
-  { path: '/home', label: 'nav.home' },
+  { path: '/homepage', label: 'nav.home' },
   { path: '/about', label: 'nav.about' },
   { path: '#contact', label: 'nav.contact', isAnchor: true },
   { path: '/blog', label: 'nav.blog' },

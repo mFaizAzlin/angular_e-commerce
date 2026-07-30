@@ -1,0 +1,11 @@
+<div class="swiper-wraper">
+  <swiper-container slides-per-view="1" loop="true" autoplay-delay="3000">
+
+    @for (banner of banners; track banner) {
+    <swiper-slide>
+      <img [src]="banner">
+    </swiper-slide>
+    }
+
+  </swiper-container>
+</div>

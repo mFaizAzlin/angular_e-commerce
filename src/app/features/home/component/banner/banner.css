@@ -1,0 +1,30 @@
+.swiper-wraper {
+    padding: 20px;
+}
+
+swiper-container {
+    width: 100%;
+    border-radius: 20px;
+    margin: auto;
+    overflow: hidden;
+}
+
+swiper-slide {
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+swiper-slide img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (width > 768px) {
+    swiper-container {
+        width: var(--max-width);
+        max-width: 100%;
+    }
+}

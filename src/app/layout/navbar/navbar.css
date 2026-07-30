@@ -94,7 +94,7 @@ nav {
     }
     
     .nav__links a {
-        color: var(--black);
+        color: var(--text-light);
         text-decoration: none;
     }
 
@@ -104,6 +104,7 @@ nav {
 
     .nav__links a.active {
         font-weight: 600;
+        color: var(--black);
         position: relative;
     }
 
